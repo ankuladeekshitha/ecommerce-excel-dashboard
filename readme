@@ -1,0 +1,44 @@
+E-commerce Sales & Orders Dashboard (Microsoft Excel)
+Project Overview
+This project is an interactive e-commerce dashboard built in Microsoft Excel. It uses transaction-level order data to summarize sales, order volume, customer purchasing behaviour, product demand, ratings, and delivery time.
+
+The workbook contains five sheets:
+- Data – transaction-level records and calculated fields.
+- Questions & KPIs – the business questions and KPI list used to guide the analysis.
+- pivot1 – pivot summaries and KPI calculations.
+- pivot 2 – additional pivot summaries, including geographic breakdowns.
+- dashboard – the visual dashboard.
+Business Questions
+1. What is the trend in the last 13 weeks?
+2. How do our customers like to buy?
+3. How many items do customers buy?
+4. Which products are popular?
+5. What is the overall gender split?
+6. Where do our customers live?
+7. How long do we take to ship the orders?
+Key Performance Indicators
+The pivot summary in the workbook reports:
+KPI	Workbook value
+Total orders	2,400
+Total quantity	11,997
+Total sales amount	$649,019.80
+Average customer rating	3.96
+Average days to deliver	2.34
+
+
+These are the values stored in the workbook's pivot summary. Refresh the PivotTables in Excel if the source data is changed.
+Dataset Fields
+The Data sheet includes:
+TX ID, Product, Quantity, Unit Price, Amount, Order Date, Ship Date, Customer Gender, Order Mode, Rating C, State, County, Days to Deliver, Weeknum, and Gender Value.
+Excel Features Used
+- PivotTables for summarising transaction data.
+- PivotCharts/charts for visual analysis.
+- KPI summaries.
+- Slicers for interactive filtering (where available in the dashboard).
+- Chart formatting and dashboard layout.
+Project Files
+- ECOMMERCE EXCEL DASHBOARD.xlsx – original Excel workbook.
+- README_Ecommerce_Excel_Dashboard.md – project overview and usage guide.
+- Ecommerce_Excel_Dashboard_Project_Report.docx – editable project report.
+Tools
+- Microsoft Excel
